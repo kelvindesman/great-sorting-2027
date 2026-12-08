@@ -29,7 +29,7 @@ The two changes in `hero.svg` are derived, as the report explains: the August 20
 | `official-bps-sakernas.csv` | The official BPS figures the report cites, with their source (not LokerDollar data) |
 | `advertised-pay-indonesia-2026-11.csv` | Advertised pay by board and year: ads, ads stating pay, median, quartiles, 95% interval, real median |
 | `indonesia-company-hiring-trends-2026-11.csv` | Hiring trends by industry and company size |
-| `ai-keywords-by-year-2026-11.csv`, `ai-keywords-indonesia-global-2026-11.csv` | AI terms in job ads by year, Indonesia against global |
+| `ai-keywords-by-year-2026-11.csv`, `ai-keywords-indonesia-global-2026-11.csv` | AI terms in job ads by year, Indonesian boards against Hacker News "Who is hiring" posts |
 | `ai-workflows-indonesia-2026-11.csv` | Generative-AI tools requested in ordinary-role ads |
 
 Every LokerDollar file is an aggregate we computed. No job-ad text, titles, company names or links are included.

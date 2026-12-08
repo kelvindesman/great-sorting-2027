@@ -45,7 +45,7 @@ def hero(o):
     b = f'<text x="20" y="28" font-size="16" font-weight="bold">Change in people, Aug 2025 to Aug 2026 (derived)</text>'
     for i, (lab, v, c) in enumerate([("Unemployed", d_unemp, "#c7c7cc"), ("Underemployed", d_under, "#006edc")]):
         y = 60 + i * 60
-        wbar = abs(v) / m * (W - 200)
+        wbar = abs(v) / m * (W - 260)
         b += f'<text x="20" y="{y + 20}">{lab}</text><rect x="150" y="{y}" width="{wbar:.1f}" height="28" fill="{c}"/>'
         b += f'<text x="{150 + wbar + 8:.1f}" y="{y + 20}">{approx(v)}</text>'
     b += '<text x="20" y="205" font-size="11">Derived from BPS Sakernas via Katadata. With published rounding, the fall in unemployed is about 76,000 to 103,000.</text>'
@@ -63,7 +63,8 @@ def tpt(o):
     b += '<polyline fill="none" stroke="#006edc" stroke-width="2.5" points="' + " ".join(f"{X(yr):.1f},{Y(v):.1f}" for yr, v in pts) + '"/>'
     for yr, v in pts:
         b += f'<circle cx="{X(yr):.1f}" cy="{Y(v):.1f}" r="4" fill="#006edc"/><text x="{X(yr):.1f}" y="{H - 14}" text-anchor="middle">{yr}</text>'
-    svg("unemployment-rate.svg", W, H, b)
+    b += f'<text x="20" y="{H + 6}" font-size="11">BPS Sakernas, August releases as first published; 2026 via Katadata. 2019 on pre-2020-census weights (5.28%).</text>'
+    svg("unemployment-rate.svg", W, H + 12, b)
 
 
 def glints_pay():
@@ -76,8 +77,8 @@ def glints_pay():
         b += f'<line x1="{L}" x2="{W - 30}" y1="{Y(v * 1e6):.1f}" y2="{Y(v * 1e6):.1f}" stroke="#eee"/><text x="{L - 8}" y="{Y(v * 1e6) + 4:.1f}" text-anchor="end">Rp{v}M</text>'
     for yr, v in pts:
         b += f'<circle cx="{X(yr):.1f}" cy="{Y(v):.1f}" r="5" fill="#006edc"/><text x="{X(yr) + 9:.1f}" y="{Y(v) + 4:.1f}">Rp{v / 1e6:.1f}M</text><text x="{X(yr):.1f}" y="{H - 14}" text-anchor="middle">{yr}</text>'
-    b += f'<text x="20" y="{H - 1}" font-size="11">2021-2025 from archived Glints pages; 2026 from our live feed, so the years sample differently.</text>'
-    svg("glints-advertised-pay.svg", W, H + 8, b)
+    b += f'<text x="20" y="{H + 13}" font-size="11">2021–2025 from archived Glints pages; 2026 from our live feed, so the years sample differently.</text>'
+    svg("glints-advertised-pay.svg", W, H + 20, b)
 
 
 if __name__ == "__main__":
