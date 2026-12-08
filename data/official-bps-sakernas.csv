@@ -1,0 +1,15 @@
+series,period,value,unit,source
+open_unemployment_rate,2019-08,5.28,% of labour force,BPS Sakernas release (first published)
+open_unemployment_rate,2020-08,7.07,% of labour force,BPS Sakernas release
+open_unemployment_rate,2021-08,6.49,% of labour force,BPS Sakernas release
+open_unemployment_rate,2022-08,5.86,% of labour force,BPS Sakernas release
+open_unemployment_rate,2023-08,5.32,% of labour force,BPS Sakernas release
+open_unemployment_rate,2024-08,4.91,% of labour force,BPS Sakernas release
+open_unemployment_rate,2025-08,4.85,% of labour force,BPS Sakernas release
+open_unemployment_rate,2026-08,4.75,% of labour force,BPS Sakernas via Katadata
+underemployment_rate,2025-08,7.91,% of workers,BPS Sakernas via Katadata
+underemployment_rate,2026-08,8.68,% of workers,BPS Sakernas via Katadata
+employed_people,2025-08,146.54,million,BPS (5 Nov 2025)
+underemployed_people,2026-08,12.84,million,BPS Sakernas via Katadata
+unemployed_people,2026-08,7.38,million,BPS Sakernas via Katadata
+informal_share,2026-08,57.93,% of workers,BPS via Investortrust

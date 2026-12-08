@@ -1,0 +1,107 @@
+table,group,item,pre_pct,post_pct,change_pp,n_pre,n_post,ci95_low_post,ci95_high_post,note
+ai_tool_use_non_ai_roles,Kalibrr+Glints Indonesia,2019,,0.0,,,723,0.0,0.53,share of ads asking a non-AI role to use AI tools
+ai_tool_use_non_ai_roles,Kalibrr+Glints Indonesia,2020,,0.0,,,610,0.0,0.63,share of ads asking a non-AI role to use AI tools
+ai_tool_use_non_ai_roles,Kalibrr+Glints Indonesia,2021,,0.0,,,1112,0.0,0.34,share of ads asking a non-AI role to use AI tools
+ai_tool_use_non_ai_roles,Kalibrr+Glints Indonesia,2022,,0.0,,,1376,0.0,0.28,share of ads asking a non-AI role to use AI tools
+ai_tool_use_non_ai_roles,Kalibrr+Glints Indonesia,2023,,0.0,,,1180,0.0,0.32,share of ads asking a non-AI role to use AI tools
+ai_tool_use_non_ai_roles,Kalibrr+Glints Indonesia,2024,,0.0,,,1454,0.0,0.26,share of ads asking a non-AI role to use AI tools
+ai_tool_use_non_ai_roles,Kalibrr+Glints Indonesia,2025,,0.27,,,1463,0.11,0.7,share of ads asking a non-AI role to use AI tools
+ai_tool_use_non_ai_roles,Kalibrr+Glints Indonesia,2026,,1.39,,,1226,0.87,2.21,share of ads asking a non-AI role to use AI tools
+ai_mention_share,Indonesia,all_ads,2.31,1.61,-0.7,20610,45220,1.5,1.73,"employers 3802/16546; pre<2022-12, post>=2023-01"
+ai_mention_share,Indonesia,same_employers,2.48,2.86,0.38,9797,11105,2.57,3.19,"employers 1823/1823; pre<2022-12, post>=2023-01"
+ai_mention_share,Thailand,all_ads,0.34,1.72,1.38,26400,30286,1.58,1.87,"employers 9265/10125; pre<2022-12, post>=2023-01"
+ai_mention_share,Thailand,same_employers,0.36,1.66,1.3,13601,13996,1.47,1.89,"employers 3089/3089; pre<2022-12, post>=2023-01"
+ai_mention_share,Vietnam,all_ads,1.76,3.45,1.69,59164,39370,3.27,3.63,"employers 21180/16917; pre<2022-12, post>=2023-01"
+ai_mention_share,Vietnam,same_employers,1.93,3.49,1.56,20561,13739,3.19,3.81,"employers 3730/3730; pre<2022-12, post>=2023-01"
+ai_mention_share,Philippines,all_ads,3.07,5.02,1.95,7159,7931,4.56,5.52,"employers 856/950; pre<2022-12, post>=2023-01"
+ai_mention_share,Philippines,same_employers,3.75,4.31,0.56,2558,5379,3.8,4.89,"employers 357/357; pre<2022-12, post>=2023-01"
+ai_mention_share,Malaysia,all_ads,1.67,4.92,3.25,3405,23851,4.65,5.2,"employers 1669/9306; pre<2022-12, post>=2023-01"
+ai_mention_share,Malaysia,same_employers,2.6,4.27,1.67,1114,3608,3.66,4.98,"employers 475/475; pre<2022-12, post>=2023-01"
+ai_mention_share,Singapore,all_ads,2.29,6.43,4.14,36821,9916,5.97,6.93,"employers 1533/551; pre<2022-12, post>=2023-01"
+ai_mention_share,Singapore,same_employers,2.62,3.74,1.12,13153,4008,3.2,4.38,"employers 196/196; pre<2022-12, post>=2023-01"
+skill_term_fixed_cells,non-technical skills,communication,46.67,53.47,6.8,1571,2718,45.76,48.33,cells up/down/flat 2/0/2
+skill_term_fixed_cells,non-technical skills,negotiation,7.66,10.64,2.98,258,581,9.31,10.86,cells up/down/flat 1/0/3
+skill_term_fixed_cells,non-technical skills,attention to detail,12.45,15.17,2.72,419,869,14.14,15.98,cells up/down/flat 0/0/4
+skill_term_fixed_cells,technical tools,Accurate / Jurnal (accounting),2.08,4.73,2.65,70,209,3.17,4.13,cells up/down/flat 2/0/2
+skill_term_fixed_cells,technical tools,TikTok,1.52,3.39,1.87,51,229,3.49,4.5,cells up/down/flat 1/0/3
+skill_term_fixed_cells,technical skills,data analysis,4.19,5.7,1.51,141,246,3.77,4.81,cells up/down/flat 1/0/3
+skill_term_fixed_cells,buzzwords,dynamic,3.54,4.9,1.36,119,244,3.73,4.77,cells up/down/flat 0/0/4
+skill_term_fixed_cells,technical tools,Canva,0.27,1.53,1.27,9,100,1.43,2.1,cells up/down/flat 1/0/3
+skill_term_fixed_cells,technical skills,accounting / tax,6.21,7.45,1.25,209,428,6.76,8.11,cells up/down/flat 0/0/4
+skill_term_fixed_cells,technical tools,AWS / GCP / cloud,3.0,4.21,1.21,101,161,2.39,3.24,cells up/down/flat 1/0/3
+skill_term_fixed_cells,non-technical skills,honest / disciplined,7.49,8.61,1.12,252,712,11.5,13.2,cells up/down/flat 1/0/3
+skill_term_fixed_cells,technical tools,Google Sheets,0.51,1.6,1.1,17,93,1.32,1.97,cells up/down/flat 1/0/3
+skill_term_fixed_cells,technical skills,automation,5.7,6.75,1.05,192,267,4.11,5.19,cells up/down/flat 1/0/3
+skill_term_fixed_cells,technical tools,Excel,9.83,10.85,1.02,331,634,10.19,11.8,cells up/down/flat 2/0/2
+skill_term_fixed_cells,technical tools,SQL,8.94,9.81,0.87,301,386,6.07,7.35,cells up/down/flat 1/1/2
+skill_term_fixed_cells,technical tools,SAP / ERP,1.78,2.64,0.86,60,131,1.91,2.68,cells up/down/flat 0/0/4
+skill_term_fixed_cells,technical skills,content creation,2.5,3.31,0.81,84,206,3.12,4.08,cells up/down/flat 1/0/3
+skill_term_fixed_cells,technical tools,CapCut,0.03,0.83,0.8,1,61,0.82,1.35,cells up/down/flat 3/0/1
+skill_term_fixed_cells,non-technical skills,time management,3.24,3.96,0.72,109,199,3.0,3.95,cells up/down/flat 0/0/4
+skill_term_fixed_cells,non-technical skills,problem solving,17.29,17.99,0.7,582,772,12.51,14.26,cells up/down/flat 1/0/3
+skill_term_fixed_cells,buzzwords,innovative,7.64,8.29,0.65,257,412,6.5,7.82,cells up/down/flat 0/0/4
+skill_term_fixed_cells,technical skills,paid ads (Meta/Google),0.68,1.3,0.62,23,72,0.99,1.57,cells up/down/flat 0/0/4
+skill_term_fixed_cells,buzzwords,data-driven,2.53,3.15,0.62,85,121,1.76,2.5,cells up/down/flat 0/0/4
+skill_term_fixed_cells,technical tools,Power BI / Tableau / Looker,1.43,2.01,0.59,48,81,1.13,1.74,cells up/down/flat 0/0/4
+skill_term_fixed_cells,non-technical skills,Mandarin,1.16,1.74,0.59,39,95,1.35,2.01,cells up/down/flat 0/0/4
+skill_term_fixed_cells,technical tools,Figma,1.1,1.68,0.58,37,74,1.02,1.6,cells up/down/flat 1/0/3
+skill_term_fixed_cells,technical tools,Instagram,2.53,3.1,0.57,85,188,2.83,3.74,cells up/down/flat 0/0/4
+skill_term_fixed_cells,technical tools,ChatGPT / AI tools,0.0,0.57,0.57,0,24,0.28,0.62,cells up/down/flat 1/0/3
+skill_term_fixed_cells,buzzwords,growth mindset,0.39,0.94,0.55,13,41,0.52,0.96,cells up/down/flat 0/0/4
+skill_term_fixed_cells,non-technical skills,teamwork,5.91,6.35,0.44,199,520,8.29,9.77,cells up/down/flat 0/0/4
+skill_term_fixed_cells,technical tools,Python,4.6,5.03,0.42,155,210,3.18,4.15,cells up/down/flat 0/0/4
+skill_term_fixed_cells,technical tools,Adobe suite,5.29,5.69,0.4,178,317,4.93,6.1,cells up/down/flat 0/0/4
+skill_term_fixed_cells,technical tools,AutoCAD,0.74,1.04,0.3,25,66,0.9,1.45,cells up/down/flat 0/0/4
+skill_term_fixed_cells,technical skills,live streaming / live selling,0.36,0.64,0.29,12,67,0.91,1.47,cells up/down/flat 1/0/3
+skill_term_fixed_cells,buzzwords,AI-driven / AI-powered,0.06,0.32,0.26,2,12,0.12,0.36,cells up/down/flat 1/0/3
+skill_term_fixed_cells,technical skills,machine learning,1.04,1.29,0.25,35,48,0.63,1.1,cells up/down/flat 0/0/4
+skill_term_fixed_cells,buzzwords,fast-paced,6.0,6.25,0.25,202,240,3.67,4.7,cells up/down/flat 0/0/4
+skill_term_fixed_cells,buzzwords,digital transformation,0.53,0.68,0.15,18,26,0.31,0.66,cells up/down/flat 0/0/4
+skill_term_fixed_cells,technical skills,copywriting,2.14,2.27,0.13,72,131,1.91,2.68,cells up/down/flat 0/0/4
+skill_term_fixed_cells,technical skills,video editing,1.72,1.85,0.13,58,105,1.5,2.2,cells up/down/flat 0/0/4
+skill_term_fixed_cells,non-technical skills,leadership,9.27,9.33,0.06,312,450,7.12,8.51,cells up/down/flat 0/0/4
+skill_term_fixed_cells,technical skills,digital marketing,4.4,4.44,0.04,148,236,3.6,4.63,cells up/down/flat 0/0/4
+skill_term_fixed_cells,technical tools,Docker / Kubernetes,2.35,2.32,-0.03,79,93,1.32,1.97,cells up/down/flat 0/1/3
+skill_term_fixed_cells,technical skills,API,5.5,5.42,-0.07,185,230,3.51,4.52,cells up/down/flat 0/0/4
+skill_term_fixed_cells,technical skills,SEO / SEM,2.7,2.4,-0.31,91,131,1.91,2.68,cells up/down/flat 0/0/4
+skill_term_fixed_cells,non-technical skills,English,25.7,25.33,-0.36,865,1064,17.44,19.43,cells up/down/flat 0/1/3
+skill_term_fixed_cells,technical skills,UI/UX,4.43,3.96,-0.46,149,163,2.42,3.28,cells up/down/flat 0/0/4
+skill_term_fixed_cells,non-technical skills,presentation,11.79,11.3,-0.5,397,545,8.71,10.21,cells up/down/flat 0/0/4
+skill_term_fixed_cells,buzzwords,self-starter / motivated,6.68,5.37,-1.32,225,209,3.17,4.13,cells up/down/flat 0/0/4
+skill_term_fixed_cells,non-technical skills,work under pressure,7.25,5.8,-1.45,244,379,5.95,7.23,cells up/down/flat 0/1/3
+skill_term_fixed_cells,technical tools,PHP / Laravel,4.01,2.23,-1.78,135,104,1.49,2.18,cells up/down/flat 0/3/1
+skill_term_fixed_cells,buzzwords,team player,5.2,3.37,-1.83,175,134,1.96,2.74,cells up/down/flat 0/1/3
+skill_term_fixed_cells,technical tools,Shopee / Tokopedia,3.8,1.89,-1.91,128,147,2.17,2.98,cells up/down/flat 0/1/3
+skill_term_fixed_cells,buzzwords,passionate,13.31,11.25,-2.06,448,476,7.56,8.98,cells up/down/flat 0/0/4
+skill_term_fixed_cells,buzzwords,startup,4.69,2.47,-2.22,158,115,1.66,2.38,cells up/down/flat 0/1/3
+skill_term_fixed_cells,technical tools,JavaScript / React,10.04,7.29,-2.75,338,302,4.68,5.83,cells up/down/flat 0/2/2
+role_title_same_employers,new since 2023,ai engineer,0,,,,8,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,new since 2023,marketing communication manager,0,,,,6,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,new since 2023,tiktok specialist,0,,,,6,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,new since 2023,host live streamer,0,,,,6,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,new since 2023,sales promotor,0,,,,5,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,new since 2023,odoo developer,0,,,,5,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,new since 2023,finance supervisor,0,,,,4,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,new since 2023,commercial,0,,,,4,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,new since 2023,cook helper,0,,,,4,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,new since 2023,brand marketing manager,0,,,,4,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,new since 2023,admin operasional,0,,,,4,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,new since 2023,guru bahasa inggris,0,,,,4,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,new since 2023,hr admin,0,,,,4,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,new since 2023,desainer grafis & brand,0,,,,4,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,new since 2023,customer relationship management,0,,,,4,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,not seen since 2023,digital ads specialist,,0,,7,,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,not seen since 2023,creative director,,0,,6,,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,not seen since 2023,human resources manager,,0,,6,,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,not seen since 2023,digital marketer,,0,,5,,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,not seen since 2023,it staff,,0,,5,,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,not seen since 2023,hrd manager,,0,,5,,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,not seen since 2023,digital marketing officer,,0,,5,,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,not seen since 2023,community development,,0,,4,,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,not seen since 2023,design engineer,,0,,4,,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,not seen since 2023,client success manager,,0,,4,,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,not seen since 2023,site manager,,0,,4,,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,not seen since 2023,product marketing manager,,0,,4,,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,not seen since 2023,market research analyst,,0,,4,,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,not seen since 2023,procurement specialist,,0,,4,,,,"employers posting it, of 1821 that posted in both eras"
+role_title_same_employers,not seen since 2023,editor,,0,,3,,,,"employers posting it, of 1821 that posted in both eras"
